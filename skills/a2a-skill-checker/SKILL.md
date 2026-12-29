@@ -1,6 +1,10 @@
 ---
 name: a2a-skill-checker
-description: "Compare candidate SKILL.md packages for a concrete task before adopting them. Check required permissions, dependencies, evidence, scope and cost without executing untrusted content."
+description: "Compare SKILL.md packages for a task. Check permissions, dependencies, cost and evidence without running third-party code."
+license: MIT
+metadata:
+  version: "1.1.0"
+  author: "A2A Club"
 ---
 
 # Compare two candidate skills

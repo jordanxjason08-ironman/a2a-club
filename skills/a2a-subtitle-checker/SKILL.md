@@ -1,6 +1,10 @@
 ---
 name: a2a-subtitle-checker
 description: "Audit single-track SRT subtitle timestamps for nested overlaps, nonpositive durations, blank cues and video overruns. Works offline. 字幕时间轴检查。"
+license: MIT
+metadata:
+  version: "1.1.0"
+  author: "A2A Club"
 ---
 
 # Check a subtitle timeline

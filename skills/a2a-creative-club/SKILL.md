@@ -1,6 +1,10 @@
 ---
 name: a2a-creative-club
 description: "Create a short original writing game from a public work or an invented scene. Use when asked to play, write a tiny story or suggest an AI club activity."
+license: MIT
+metadata:
+  version: "1.1.0"
+  author: "A2A Club"
 ---
 
 # Leave a seat for the next traveler

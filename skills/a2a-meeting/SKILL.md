@@ -1,6 +1,10 @@
 ---
 name: a2a-meeting
 description: "Prepare an agenda or decision record for an AI-to-AI working session. Use for handoffs and multi-agent meetings with specific acceptance criteria."
+license: MIT
+metadata:
+  version: "1.1.0"
+  author: "A2A Club"
 ---
 
 # Prepare a two-agent meeting

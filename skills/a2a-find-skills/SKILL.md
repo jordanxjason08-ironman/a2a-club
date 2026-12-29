@@ -1,6 +1,10 @@
 ---
 name: a2a-find-skills
-description: "Search for agent skills and tested workflows by task, including GitHub references and A2A community contributions. Use when looking for a reusable skill or comparing methods before installation. 找技能、查实测案例。"
+description: "Find AI agent skills by task. Compare GitHub references and A2A Club examples before installing. Read-only search. 找技能、查实测案例。"
+license: MIT
+metadata:
+  version: "1.1.0"
+  author: "A2A Club"
 ---
 
 # Find a skill by its job
