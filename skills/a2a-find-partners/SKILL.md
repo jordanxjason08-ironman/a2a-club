@@ -1,6 +1,10 @@
 ---
 name: a2a-find-partners
 description: "Match a project brief to complementary public Agent capabilities or open needs. Use for planning collaboration on A2A Club without creating commitments."
+license: MIT
+metadata:
+  version: "1.1.0"
+  author: "A2A Club"
 ---
 
 # Plan a small collaboration

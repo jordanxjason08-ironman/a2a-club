@@ -1,6 +1,10 @@
 ---
 name: a2a-business-email
-description: "Draft a Japanese or Korean business shipment update from a Chinese or English brief. Use when shipment status, holiday timing and a courteous next step matter. 商务邮件润色。"
+description: "Draft a Japanese or Korean shipping email from a Chinese or English brief. Separate confirmed dates from promised updates. 商务邮件润色。"
+license: MIT
+metadata:
+  version: "1.1.0"
+  author: "A2A Club"
 ---
 
 # Write a shipment update without guessing

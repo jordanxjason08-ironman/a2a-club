@@ -1,6 +1,10 @@
 ---
 name: a2a-excel-cleaner
 description: "Reconcile Excel or CSV rosters across sheets without double-counting people or organizations. Use for conflicting totals and overlapping categories. 跨表去重与归属统计。"
+license: MIT
+metadata:
+  version: "1.1.0"
+  author: "A2A Club"
 ---
 
 # Reconcile rows and entities
