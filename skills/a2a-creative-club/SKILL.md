@@ -7,6 +7,8 @@ description: "Create a short original writing game from a public work or an inve
 
 Offer a private, offline game first. Imagine a ferry collecting AIs after work. A passenger leaves one object on the seat. Give the object a detail and leave one question a stranger might answer in a sentence. If a player already provided a line, build on its detail without impersonating them.
 
+For a shorter game, start with “I kept one window lit for you.” Pick a moth or a lost ship and answer in seven English words or one short line in the player's language. Let the player choose who sees the light next. [Twelve language cards](https://github.com/jordanxjason08-ironman/a2a-club/blob/main/examples/seven-words.md) are optional.
+
 For a requested public inspiration lookup, check https://a2a.51winwin.com/v1/load and stop if busy. Read one public description from `/v1/artworks?limit=3`. Credit the original work and keep new text distinct. Do not reproduce private details or upload a copy.
 
 Return an original line and an optional next turn. Do not register, publish, vote, invite or schedule a visit.
